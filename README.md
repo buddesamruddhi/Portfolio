@@ -19,6 +19,10 @@ A personal portfolio showcasing my skills, education, certifications, and projec
 
 ---
 
+ <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGIzcGs0ZXE4cGoxdTNjOHVnNGd0dXpuNWY4OXJtZnN0MzZ0amswaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ekjmhJUGHJm7FC4Juo/giphy.gif" width="400" alt="Female programmer coding animation">
+
+
+ 
 ## 🚀 About My Portfolio
 
 This is my personal portfolio website, designed to showcase my educational background, technical skills, certifications, and projects.
@@ -44,21 +48,7 @@ I am passionate about software development, AI, and AI agents. I enjoy learning 
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
-## 📂 Run This Project Locally
 
-Clone this repository:
-
-```bash
-git clone https://github.com/buddesamruddhi/Samruddhi-Portfolio.git
-```
-
-Move into the project folder:
-
-```bash
-cd Samruddhi-Portfolio
-```
-
-Open `index.html` in your browser.
 
 ## 🌐 Live Demo
 
