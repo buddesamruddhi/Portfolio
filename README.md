@@ -3,10 +3,6 @@ A personal portfolio showcasing my skills, education, certifications, and projec
 
 # 👩🏻‍💻 Samruddhi Budde | Personal Portfolio
 
-<div align="center">
-
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGIzcGs0ZXE4cGoxdTNjOHVnNGd0dXpuNWY4OXJtZnN0MzZ0amswaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ekjmhJUGHJm7FC4Juo/giphy.gif" width="400" alt="Female programmer coding animation">
-
   ### Hi, I'm Samruddhi Budde 👋
 
   **Computer Science & Engineering Student | Software Development | AI & AI Agents**
