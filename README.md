@@ -7,7 +7,7 @@ A personal portfolio showcasing my skills, education, certifications, and projec
 
   **Computer Science & Engineering Student | Software Development | AI & AI Agents**
 
-  [![Portfolio](https://img.shields.io/badge/🌐_Visit_My_Portfolio-8A2BE2?style=for-the-badge)](https://samruddhiportfolio2027.netlify.app/)
+8A2BE2?style=for-the-badge)](https://samruddhiportfolio2027.netlify.app/)
 
 </div>
 
@@ -38,9 +38,6 @@ I am passionate about software development, AI, and AI agents. I enjoy learning 
 
 
 
-## 🌐 Live Demo
-
-[**View My Live Portfolio**](https://samruddhiportfolio2027.netlify.app/)
 
 ## 📬 Connect With Me
 
