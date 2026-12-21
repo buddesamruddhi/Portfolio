@@ -3,7 +3,7 @@ A personal portfolio showcasing my skills, education, certifications, and projec
 
 # 👩🏻‍💻 Samruddhi Budde | Personal Portfolio
 
-  ### Hi, I'm Samruddhi Budde 👋
+  ### Hi, I'm Samruddhi Budde 
 
   **Computer Science & Engineering Student | Software Development | AI & AI Agents**
 
