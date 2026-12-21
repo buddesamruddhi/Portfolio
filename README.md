@@ -7,8 +7,6 @@ A personal portfolio showcasing my skills, education, certifications, and projec
 
   **Computer Science & Engineering Student | Software Development | AI & AI Agents**
 
-8A2BE2?style=for-the-badge)](https://samruddhiportfolio2027.netlify.app/)
-
 </div>
 
 ---
